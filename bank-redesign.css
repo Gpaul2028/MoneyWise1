@@ -1,0 +1,516 @@
+/* Native select menus inherit the active color scheme, including their opened option list. */
+html[data-theme="dark"] select,
+html[data-theme="dark"] option,
+html[data-theme="dark"] optgroup {
+  color-scheme: dark;
+  background-color: #211f24;
+  color: #f2eef0;
+}
+html[data-theme="dark"] .filters select {
+  background: #18171b;
+  border-color: #3b373e;
+  color: #f2eef0;
+}
+html[data-theme="dark"] select:hover:not(:disabled) { border-color: #76604d; }
+html[data-theme="dark"] select:focus-visible { outline: 2px solid #d8ad60; outline-offset: 2px; }
+html[data-theme="dark"] option:checked { background: #493a34; color: #fff2d5; }
+html[data-theme="dark"] option:hover,
+html[data-theme="dark"] option:focus { background: #393238; color: #fff5e8; }
+html[data-theme="dark"] option:disabled,
+html[data-theme="dark"] optgroup:disabled,
+html[data-theme="dark"] select:disabled { background: #2a282d; color: #89858d; }
+
+html[data-theme="light"] select,
+html[data-theme="light"] option,
+html[data-theme="light"] optgroup {
+  color-scheme: light;
+  background-color: #fffaf5;
+  color: #302b2c;
+}
+html[data-theme="light"] .filters select {
+  background: #fffaf5;
+  border-color: #d6cbc1;
+  color: #302b2c;
+}
+html[data-theme="light"] select:hover:not(:disabled) { border-color: #b18b5b; }
+html[data-theme="light"] select:focus-visible { outline: 2px solid #a77839; outline-offset: 2px; }
+html[data-theme="light"] option:checked { background: #e8dccd; color: #302b2c; }
+html[data-theme="light"] option:hover,
+html[data-theme="light"] option:focus { background: #f0e7dc; color: #302b2c; }
+html[data-theme="light"] option:disabled,
+html[data-theme="light"] optgroup:disabled,
+html[data-theme="light"] select:disabled { background: #eee8e2; color: #827a78; }
+
+/* Five savings milestones, each with a dedicated scene treatment in either theme. */
+.bank-stage { border: 1px solid transparent; transition: background-color .25s, border-color .25s; }
+.bank-stage:after { display: block; inset: 3% 7% 13%; background-size: 30px 30px; }
+.bank-stage-copy .stage-rank { font-weight: 700; }
+.bank-stage .bank-art { filter: drop-shadow(0 9px 9px #0005); }
+.bank-art [class] { transition: fill .3s ease, stroke .3s ease, opacity .3s ease; }
+.bank-art stop { transition: stop-color .3s ease; }
+
+html[data-theme="dark"] .bank-stage.tier-0 { background-color: #182329; background-image: radial-gradient(ellipse at 50% 73%,#6fa6a51a,transparent 62%),linear-gradient(145deg,#1e2b30,#151d21 70%); border-color: #34474b; }
+html[data-theme="dark"] .bank-stage.tier-1 { background-color: #2a201d; background-image: radial-gradient(ellipse at 50% 72%,#d08a5118,transparent 62%),linear-gradient(145deg,#342521,#211a19 72%); border-color: #523930; }
+html[data-theme="dark"] .bank-stage.tier-2 { background-color: #20282d; background-image: radial-gradient(ellipse at 50% 72%,#92a9a51b,transparent 63%),linear-gradient(145deg,#29363b,#1b2126 72%); border-color: #394a4e; }
+html[data-theme="dark"] .bank-stage.tier-3 { background-color: #202820; background-image: radial-gradient(ellipse at 50% 73%,#98b28220,transparent 62%),linear-gradient(145deg,#293327,#1a211b 73%); border-color: #465342; }
+html[data-theme="dark"] .bank-stage.tier-4 { background-color: #29211b; background-image: radial-gradient(ellipse at 50% 72%,#e3b86624,transparent 65%),linear-gradient(145deg,#382a1d,#211a18 73%); border-color: #655038; }
+html[data-theme="dark"] .bank-stage:after { opacity: .5; }
+html[data-theme="dark"] .bank-stage.tier-0:after { background-image: linear-gradient(#9bc2c20b 1px,transparent 1px),linear-gradient(90deg,#9bc2c20b 1px,transparent 1px); }
+html[data-theme="dark"] .bank-stage.tier-1:after { background-image: repeating-linear-gradient(135deg,#d1a15a0b 0 1px,transparent 1px 12px); }
+html[data-theme="dark"] .bank-stage.tier-2:after { background-image: radial-gradient(#c0d5d10e .8px,transparent .8px); background-size: 13px 13px; }
+html[data-theme="dark"] .bank-stage.tier-3:after { background-image: repeating-linear-gradient(0deg,#a9c18a0a 0 1px,transparent 1px 16px); }
+html[data-theme="dark"] .bank-stage.tier-4:after { background-image: repeating-linear-gradient(45deg,#ead39a0b 0 1px,transparent 1px 14px),repeating-linear-gradient(-45deg,#ead39a08 0 1px,transparent 1px 14px); }
+html[data-theme="dark"] .bank-stage.tier-0 .stage-rank { color: #b5d3d2; }
+html[data-theme="dark"] .bank-stage.tier-1 .stage-rank { color: #e9bc7c; }
+html[data-theme="dark"] .bank-stage.tier-2 .stage-rank { color: #c1d4d0; }
+html[data-theme="dark"] .bank-stage.tier-3 .stage-rank { color: #c5d39c; }
+html[data-theme="dark"] .bank-stage.tier-4 .stage-rank { color: #f0d28e; }
+html[data-theme="dark"] .bank-stage .stage-message { background: #111316c9; border-color: #ffffff1a; color: #e7e2df; }
+
+html[data-theme="light"] .bank-stage { background-color: #f3eee8; }
+html[data-theme="light"] .bank-stage.tier-0 { background-color: #e7efeb; background-image: radial-gradient(ellipse at 50% 73%,#6d94941c,transparent 62%),linear-gradient(145deg,#edf3ef,#e0e9e5 76%); border-color: #ccd9d3; }
+html[data-theme="light"] .bank-stage.tier-1 { background-color: #f1e8df; background-image: radial-gradient(ellipse at 50% 73%,#b77b4a18,transparent 62%),linear-gradient(145deg,#f5eee5,#eadfd5 76%); border-color: #decbb9; }
+html[data-theme="light"] .bank-stage.tier-2 { background-color: #ebe8ef; background-image: radial-gradient(ellipse at 50% 73%,#83748f20,transparent 62%),linear-gradient(145deg,#f3f0f5,#e4e0e9 76%); border-color: #d4cedd; }
+html[data-theme="light"] .bank-stage.tier-3 { background-color: #e9ecdf; background-image: radial-gradient(ellipse at 50% 73%,#71845921,transparent 62%),linear-gradient(145deg,#f0f0e5,#e3e8d8 76%); border-color: #d0d5c0; }
+html[data-theme="light"] .bank-stage.tier-4 { background-color: #f0e5cd; background-image: radial-gradient(ellipse at 50% 73%,#c18a421f,transparent 65%),linear-gradient(145deg,#f5ecd9,#e9d9ba 76%); border-color: #ddcba9; }
+html[data-theme="light"] .bank-stage:after { opacity: .58; }
+html[data-theme="light"] .bank-stage.tier-0:after { background-image: linear-gradient(#52747710 1px,transparent 1px),linear-gradient(90deg,#52747710 1px,transparent 1px); }
+html[data-theme="light"] .bank-stage.tier-1:after { background-image: repeating-linear-gradient(135deg,#a26a3e0d 0 1px,transparent 1px 12px); }
+html[data-theme="light"] .bank-stage.tier-2:after { background-image: radial-gradient(#655d750f .8px,transparent .8px); background-size: 13px 13px; }
+html[data-theme="light"] .bank-stage.tier-3:after { background-image: repeating-linear-gradient(0deg,#6878490e 0 1px,transparent 1px 16px); }
+html[data-theme="light"] .bank-stage.tier-4:after { background-image: repeating-linear-gradient(45deg,#906c380d 0 1px,transparent 1px 14px),repeating-linear-gradient(-45deg,#906c3809 0 1px,transparent 1px 14px); }
+html[data-theme="light"] .bank-stage.tier-0 .stage-rank { color: #435e60; }
+html[data-theme="light"] .bank-stage.tier-1 .stage-rank { color: #835632; }
+html[data-theme="light"] .bank-stage.tier-2 .stage-rank { color: #60566c; }
+html[data-theme="light"] .bank-stage.tier-3 .stage-rank { color: #4d603d; }
+html[data-theme="light"] .bank-stage.tier-4 .stage-rank { color: #78532c; }
+html[data-theme="light"] .bank-stage .stage-message { background: #fffaf2e8; border-color: #d7cdc2; color: #4d4643; box-shadow: none; backdrop-filter: none; }
+html[data-theme="light"] .bank-stage #bank-scene .bank-art,
+html[data-theme="light"] .bank-stage:hover #bank-scene .bank-art { filter: drop-shadow(0 5px 6px #43342618) !important; }
+html[data-theme="light"] .progress-fill { background: linear-gradient(90deg,#bd5148,#d9785e); }
+html[data-theme="light"] .day-bar { background: linear-gradient(#cf7664,#b54c43); }
+
+/* Tier 1: glass-and-steel branch. */
+html[data-theme="dark"] .bank-stage.tier-0 .modern-shell { fill: #26363b; stroke: #9aafb0; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-roof,
+html[data-theme="dark"] .bank-stage.tier-0 .modern-foundation { fill: #52676c; stroke: #cfdbd4; }
+html[data-theme="dark"] .bank-stage.tier-0 #modernGlass stop:nth-of-type(1) { stop-color: #9ab5b5; }
+html[data-theme="dark"] .bank-stage.tier-0 #modernGlass stop:nth-of-type(2) { stop-color: #385057; }
+html[data-theme="dark"] .bank-stage.tier-0 #modernGlass stop:nth-of-type(3) { stop-color: #adc0b8; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-mullions,
+html[data-theme="dark"] .bank-stage.tier-0 .modern-door-detail { stroke: #c0d0ca; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-door { fill: #1d2b30; stroke: #d2d9cf; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-sign { fill: #172327; stroke: #cfb66f; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-sign-main { fill: #fff4d6; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-sign-sub { fill: #d8c58f; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-canopy { fill: #3c555b; stroke: #bfd0ca; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-canopy-light { stroke: #f2d184; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-paving { stroke: #b4c2bb; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-planter { fill: #384c43; stroke: #91a295; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-shrubs { fill: #718566; stroke: #293c32; }
+html[data-theme="dark"] .bank-stage.tier-0 .modern-bike-rack { stroke: #c2d0cc; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-shell { fill: #dce8e4; stroke: #718c8c; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-roof,
+html[data-theme="light"] .bank-stage.tier-0 .modern-foundation { fill: #637d7d; stroke: #f3f2e9; }
+html[data-theme="light"] .bank-stage.tier-0 #modernGlass stop:nth-of-type(1) { stop-color: #eef3e9; }
+html[data-theme="light"] .bank-stage.tier-0 #modernGlass stop:nth-of-type(2) { stop-color: #91adae; }
+html[data-theme="light"] .bank-stage.tier-0 #modernGlass stop:nth-of-type(3) { stop-color: #d9e4dc; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-mullions,
+html[data-theme="light"] .bank-stage.tier-0 .modern-door-detail { stroke: #e9eee3; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-door { fill: #354a4e; stroke: #f2f0e6; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-sign { fill: #34494b; stroke: #d7b866; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-sign-main { fill: #fff8e8; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-sign-sub { fill: #e8d7a7; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-canopy { fill: #6f8985; stroke: #d5e0d7; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-canopy-light { stroke: #fff0bd; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-paving { stroke: #8d9f9a; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-planter { fill: #86978a; stroke: #60756a; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-shrubs { fill: #72875e; stroke: #51634c; }
+html[data-theme="light"] .bank-stage.tier-0 .modern-bike-rack { stroke: #52696b; }
+
+/* Tier 2: Art Deco, with dark plum, copper and stepped brass geometry. */
+html[data-theme="dark"] .bank-stage.tier-1 .deco-wall { fill: #49322f; stroke: #c98a58; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-steps { fill: #594438; stroke: #d09c65; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-cornice { fill: #9d7144; stroke: #efce88; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-pier { stroke: #d39b58; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-relief,
+html[data-theme="dark"] .bank-stage.tier-1 .deco-inlay,
+html[data-theme="dark"] .bank-stage.tier-1 .deco-step-inlay,
+html[data-theme="dark"] .bank-stage.tier-1 .deco-relief-detail { stroke: #f0c778; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-entry-frame { fill: #76533c; stroke: #f0cd80; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-door { fill: #263236; stroke: #d2a35e; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-door-lines,
+html[data-theme="dark"] .bank-stage.tier-1 .deco-handrail { stroke: #e5bc72; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-handle { fill: #ffe09a; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-uplight { stroke: #f3cf7b; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-planter { fill: #44352d; stroke: #c79253; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-hedge { fill: #62754d; stroke: #29382d; }
+html[data-theme="dark"] .bank-stage.tier-1 .deco-relief-panel { fill: #392b2b; stroke: #d9a85b; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-wall { fill: #eadccf; stroke: #9e6847; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-steps { fill: #c9b19b; stroke: #96714f; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-cornice { fill: #b5824d; stroke: #f3dcaa; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-pier { stroke: #a97a43; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-relief,
+html[data-theme="light"] .bank-stage.tier-1 .deco-inlay,
+html[data-theme="light"] .bank-stage.tier-1 .deco-step-inlay,
+html[data-theme="light"] .bank-stage.tier-1 .deco-relief-detail { stroke: #91613b; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-entry-frame { fill: #b28a60; stroke: #f2d28d; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-door { fill: #435a5c; stroke: #a97441; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-door-lines,
+html[data-theme="light"] .bank-stage.tier-1 .deco-handrail { stroke: #f0d294; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-handle { fill: #fff0bc; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-uplight { stroke: #d5a452; filter:none; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-planter { fill: #dbc6ae; stroke: #a47a4e; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-hedge { fill: #779067; stroke: #51694e; }
+html[data-theme="light"] .bank-stage.tier-1 .deco-relief-panel { fill: #f3e8d4; stroke: #b5824d; }
+
+/* Tier 3: Beaux-Arts, a slate-and-sage banking hall with stone arches. */
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-wall { fill: #3c4b4b; stroke: #9aafa5; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-cornice { fill: #777b6c; stroke: #d5c89f; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-podium,
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-stairs { fill: #555b52; stroke: #b5aa8e; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-hall-opening,
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-window-frame { fill: #282f32; stroke: #d5c89f; }
+html[data-theme="dark"] .bank-stage.tier-2 #modernGlass stop:nth-of-type(1) { stop-color: #829c98; }
+html[data-theme="dark"] .bank-stage.tier-2 #modernGlass stop:nth-of-type(2) { stop-color: #34474b; }
+html[data-theme="dark"] .bank-stage.tier-2 #modernGlass stop:nth-of-type(3) { stop-color: #aab7a4; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-hall-lines,
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-pilaster { stroke: #c6c4ac; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-keystone { fill: #b38d50; stroke: #f0d694; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-base-line,
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-entry-threshold,
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-balustrade { stroke: #c1b697; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-lamp-post { stroke: #dfca94; }
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-urn-base,
+html[data-theme="dark"] .bank-stage.tier-2 .beaux-urn { fill: #738274; stroke: #d1c5a6; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-wall { fill: #e0dce7; stroke: #81788e; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-cornice { fill: #f0edf2; stroke: #938a9e; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-podium,
+html[data-theme="light"] .bank-stage.tier-2 .beaux-stairs { fill: #bdb6c7; stroke: #81788e; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-podium { fill: #bdb6c7; stroke: #81788e; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-hall-opening,
+html[data-theme="light"] .bank-stage.tier-2 .beaux-window-frame { fill: #696477; stroke: #f4edf1; }
+html[data-theme="light"] .bank-stage.tier-2 #modernGlass stop:nth-of-type(1) { stop-color: #e6e0ec; }
+html[data-theme="light"] .bank-stage.tier-2 #modernGlass stop:nth-of-type(2) { stop-color: #838393; }
+html[data-theme="light"] .bank-stage.tier-2 #modernGlass stop:nth-of-type(3) { stop-color: #d9e0dc; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-hall-lines,
+html[data-theme="light"] .bank-stage.tier-2 .beaux-pilaster { stroke: #f0ebf2; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-keystone { fill: #aa8244; stroke: #f1d18c; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-base-line,
+html[data-theme="light"] .bank-stage.tier-2 .beaux-entry-threshold,
+html[data-theme="light"] .bank-stage.tier-2 .beaux-balustrade { stroke: #71687c; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-lamp-post { stroke: #5b5850; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-urn-base,
+html[data-theme="light"] .bank-stage.tier-2 .beaux-urn { fill: #89987a; stroke: #596d59; }
+html[data-theme="light"] .bank-stage.tier-2 .beaux-urn-base { fill: #83778a; stroke: #5c5268; }
+
+/* Tier 4: redesigned Greek Revival portico, with a carved tympanum and ionic capitals. */
+html[data-theme="dark"] .bank-stage.tier-3 .greek-pediment { fill: #536b58; stroke: #d1c58f; stroke-width: 3; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-entablature { fill: #7b775d; stroke: #e0c77f; stroke-width: 2.2; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-podium { fill: #424c3e; stroke: #c3b78c; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-column { stroke: #9dad89; stroke-width: 18; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-column-flute { stroke: #d0d5af; opacity: .78; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-capital,
+html[data-theme="dark"] .bank-stage.tier-3 .greek-base { fill: #889575; stroke: #e3d19a; stroke-width: 2; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-door-frame { fill: #9f7945; stroke: #f0d38c; stroke-width: 3; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-door { fill: #283b38; stroke: #d9bc70; stroke-width: 2; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-door-lines,
+html[data-theme="dark"] .bank-stage.tier-3 .greek-frieze-line { stroke: #efcf7c; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-inscription { fill: #f0d99a; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-lion-statue { fill: #71845d; stroke: #26352b; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-ridge,
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-inset { fill: none; stroke: #dcca91; stroke-width: 1.8; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-medallion { fill: #324438; stroke: #f0cc74; stroke-width: 2.2; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-medallion-ring { fill: none; stroke: #d6b769; stroke-width: 1.2; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-rosette { fill: #e2c77e; stroke: #594b34; stroke-width: 1; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-cornice,
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-volutes { fill: none; stroke: #f1d590; stroke-width: 1.7; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-stair-inlay { fill: none; stroke: #aeb38b; stroke-width: 1.4; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-restoration-stair-emblem { fill: none; stroke: #e8cd80; stroke-width: 2; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-pediment { fill: #dce3d1; stroke: #6b8064; stroke-width: 3; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-entablature { fill: #aab597; stroke: #6d7c59; stroke-width: 2.2; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-podium { fill: #c3cbb5; stroke: #7f8a6c; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-column { stroke: #9eae91; stroke-width: 18; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-column-flute { stroke: #eef0dc; opacity: .85; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-capital,
+html[data-theme="light"] .bank-stage.tier-3 .greek-base { fill: #c8cfb7; stroke: #728369; stroke-width: 2; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-door-frame { fill: #b28b4e; stroke: #f5dfa0; stroke-width: 3; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-door { fill: #526d62; stroke: #b88c46; stroke-width: 2; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-door-lines,
+html[data-theme="light"] .bank-stage.tier-3 .greek-frieze-line { stroke: #f2d999; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-inscription { fill: #4d573f; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-lion-statue { fill: #899775; stroke: #53694d; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-ridge,
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-inset { fill: none; stroke: #6b8064; stroke-width: 1.8; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-medallion { fill: #e8ead9; stroke: #a27b3e; stroke-width: 2.2; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-medallion-ring { fill: none; stroke: #a27b3e; stroke-width: 1.2; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-rosette { fill: #b58a47; stroke: #6e5837; stroke-width: 1; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-cornice,
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-volutes { fill: none; stroke: #f6e1a6; stroke-width: 1.7; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-stair-inlay { fill: none; stroke: #899474; stroke-width: 1.4; }
+html[data-theme="light"] .bank-stage.tier-3 .greek-restoration-stair-emblem { fill: none; stroke: #ae8543; stroke-width: 2; }
+
+/* Tier 5: Roman marble and warm terracotta, distinct from the Greek portico. */
+html[data-theme="dark"] .bank-stage.tier-4 .roman-podium { fill: #57443a; stroke: #d0a96a; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-dome { fill: #775744; stroke: #e2c17e; stroke-width: 3; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-coffer-rings,
+html[data-theme="dark"] .bank-stage.tier-4 .roman-coffer-ribs { stroke: #e0bd78; opacity: .9; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-oculus-outer { fill: #a1763d; stroke: #ffe6a1; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-oculus { fill: #293134; stroke: #f5d78a; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-side-arches,
+html[data-theme="dark"] .bank-stage.tier-4 .roman-hall-arch { fill: #4d3b32; stroke: #e8d1a0; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-column { stroke: #c3ad84; stroke-width: 20; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-column-flute { stroke: #f0ddae; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-capital,
+html[data-theme="dark"] .bank-stage.tier-4 .roman-column-base { fill: #a99168; stroke: #ead29a; }
+html[data-theme="dark"] .bank-stage.tier-4 .roman-acanthus { stroke: #f1d184; }
+html[data-theme="dark"] .bank-stage.tier-4 .mosaic-floor { fill: #40352e; stroke: #dbb96d; }
+html[data-theme="dark"] .bank-stage.tier-4 .mosaic-grout,
+html[data-theme="dark"] .bank-stage.tier-4 .mosaic-grid { stroke: #b88e4f; }
+html[data-theme="dark"] .bank-stage.tier-4 .mosaic-tessera { fill: #e1bc65; stroke: #463a2c; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-podium { fill: #d7c5a1; stroke: #8d6a42; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-dome { fill: #d8b78d; stroke: #9a6d45; stroke-width: 3; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-coffer-rings,
+html[data-theme="light"] .bank-stage.tier-4 .roman-coffer-ribs { stroke: #986a40; opacity: .85; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-oculus-outer { fill: #ae8147; stroke: #f9e4aa; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-oculus { fill: #596a67; stroke: #f4e0a3; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-side-arches,
+html[data-theme="light"] .bank-stage.tier-4 .roman-hall-arch { fill: #8e7557; stroke: #f4e8cf; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-column { stroke: #b9a57e; stroke-width: 20; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-column-flute { stroke: #efe1c6; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-capital,
+html[data-theme="light"] .bank-stage.tier-4 .roman-column-base { fill: #dfcca8; stroke: #987448; }
+html[data-theme="light"] .bank-stage.tier-4 .roman-acanthus { stroke: #936c43; }
+html[data-theme="light"] .bank-stage.tier-4 .mosaic-floor { fill: #b49c72; stroke: #f2e5c9; }
+html[data-theme="light"] .bank-stage.tier-4 .mosaic-grout,
+html[data-theme="light"] .bank-stage.tier-4 .mosaic-grid { stroke: #88734f; }
+html[data-theme="light"] .bank-stage.tier-4 .mosaic-tessera { fill: #97713d; stroke: #f2e5c9; }
+
+/* The 75% milestone receives new carved Greek Revival detailing in both themes. */
+.bank-stage.tier-3 .greek-relief { opacity: .12; }
+.bank-stage.tier-3 .greek-restoration { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .bank-stage { transition: none; }
+  .bank-art [class], .bank-art stop { transition: none; }
+}
+
+/* These bank palettes follow the theme control's explicit bank-theme state. */
+.bank-stage[data-bank-theme="light"].tier-0 { background-color: #f1ebe4 !important; background-image: radial-gradient(ellipse at 50% 73%,#be796036,transparent 62%),linear-gradient(145deg,#f7f1e9,#e3ece8 76%) !important; border-color: #d8c7b9 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .stage-rank { color: #35575a !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-shell { fill: #e8e5dc !important; stroke: #47676a !important; stroke-width: 3 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-roof,
+.bank-stage[data-bank-theme="light"].tier-0 .modern-foundation { fill: #526e72 !important; stroke: #d9e0d7 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 #modernGlass stop:nth-of-type(1) { stop-color: #cfdfd9 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 #modernGlass stop:nth-of-type(2) { stop-color: #789397 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 #modernGlass stop:nth-of-type(3) { stop-color: #e1e5dc !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-glass { stroke: #faf4e8 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-mullions,
+.bank-stage[data-bank-theme="light"].tier-0 .modern-door-detail { stroke: #eef0e6 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-door { fill: #b9574c !important; stroke: #f7e9d1 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-sign { fill: #263a3e !important; stroke: #d3ad67 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-sign-main { fill: #fff8e8 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-sign-sub { fill: #e5c987 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-canopy { fill: #b96b52 !important; stroke: #f2d9a1 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-canopy-light { stroke: #ffe5a4 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-paving { stroke: #6f8581 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-planter { fill: #bb8e68 !important; stroke: #735c49 !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-shrubs { fill: #78916c !important; stroke: #4e684e !important; }
+.bank-stage[data-bank-theme="light"].tier-0 .modern-bike-rack { stroke: #4b6669 !important; }
+
+.bank-stage[data-bank-theme="light"].tier-1 { background-color: #f1e6df !important; background-image: radial-gradient(ellipse at 50% 73%,#b26a4928,transparent 62%),linear-gradient(145deg,#f5ebe5,#e9dcd4 76%) !important; border-color: #dfc9ba !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .stage-rank { color: #805336 !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-wall { fill: #eadbd2 !important; stroke: #9b674b !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-steps { fill: #c8ad97 !important; stroke: #8f6a50 !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-cornice { fill: #b77e4d !important; stroke: #f2d69b !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-pier { stroke: #bc8950 !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-relief,
+.bank-stage[data-bank-theme="light"].tier-1 .deco-inlay,
+.bank-stage[data-bank-theme="light"].tier-1 .deco-step-inlay,
+.bank-stage[data-bank-theme="light"].tier-1 .deco-relief-detail { stroke: #96633d !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-entry-frame { fill: #b98b5c !important; stroke: #f5dda3 !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-door { fill: #405957 !important; stroke: #c28c4b !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-door-lines,
+.bank-stage[data-bank-theme="light"].tier-1 .deco-handrail { stroke: #f2d494 !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-uplight { stroke: #c89752 !important; filter: none !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-hedge { fill: #789067 !important; stroke: #516a4e !important; }
+.bank-stage[data-bank-theme="light"].tier-1 .deco-relief-panel { fill: #f3e6d7 !important; stroke: #b4824d !important; }
+
+.bank-stage[data-bank-theme="light"].tier-2 { background-color: #ebe8ef !important; background-image: radial-gradient(ellipse at 50% 73%,#83748f2b,transparent 62%),linear-gradient(145deg,#f4f0f5,#e1dce8 76%) !important; border-color: #d4cedd !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .stage-rank { color: #5d526c !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-wall { fill: #ded9e5 !important; stroke: #786f87 !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-cornice { fill: #f2eef3 !important; stroke: #8c8299 !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-podium,
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-stairs { fill: #bab3c5 !important; stroke: #776d84 !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-hall-opening,
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-window-frame { fill: #666273 !important; stroke: #f4edf1 !important; }
+.bank-stage[data-bank-theme="light"].tier-2 #modernGlass stop:nth-of-type(1) { stop-color: #e5deeb !important; }
+.bank-stage[data-bank-theme="light"].tier-2 #modernGlass stop:nth-of-type(2) { stop-color: #7e8191 !important; }
+.bank-stage[data-bank-theme="light"].tier-2 #modernGlass stop:nth-of-type(3) { stop-color: #d6dedb !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-hall-lines,
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-pilaster { stroke: #f3edf2 !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-keystone { fill: #a77e44 !important; stroke: #f1d18c !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-base-line,
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-entry-threshold,
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-balustrade { stroke: #71687c !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-urn { fill: #89977a !important; stroke: #596d59 !important; }
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-lamp-post { stroke: #5d5661 !important; }
+
+.bank-stage[data-bank-theme="light"].tier-3 { background-color: #e9ecdf !important; background-image: radial-gradient(ellipse at 50% 73%,#7184592b,transparent 62%),linear-gradient(145deg,#f1f0e5,#e0e6d5 76%) !important; border-color: #d0d5c0 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .stage-rank { color: #4d603d !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-pediment { fill: #dce3d1 !important; stroke: #687d60 !important; stroke-width: 3 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-entablature { fill: #aab597 !important; stroke: #6d7c59 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-podium { fill: #c3cbb5 !important; stroke: #7f8a6c !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-column { stroke: #9eae91 !important; stroke-width: 18 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-column-flute { stroke: #eef0dc !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-capital,
+.bank-stage[data-bank-theme="light"].tier-3 .greek-base { fill: #c8cfb7 !important; stroke: #728369 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-door-frame { fill: #b28b4e !important; stroke: #f5dfa0 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-door { fill: #526d62 !important; stroke: #b88c46 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-door-lines,
+.bank-stage[data-bank-theme="light"].tier-3 .greek-frieze-line { stroke: #f2d999 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-medallion { fill: #e8ead9 !important; stroke: #a27b3e !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-rosette { fill: #b58a47 !important; stroke: #6e5837 !important; }
+
+.bank-stage[data-bank-theme="light"].tier-4 { background-color: #f0e5cd !important; background-image: radial-gradient(ellipse at 50% 73%,#c18a4233,transparent 65%),linear-gradient(145deg,#f6eddc,#e7d6b6 76%) !important; border-color: #ddcba9 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .stage-rank { color: #78532c !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-podium { fill: #d7c5a1 !important; stroke: #8d6a42 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-dome { fill: #d8b78d !important; stroke: #9a6d45 !important; stroke-width: 3 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-coffer-rings,
+.bank-stage[data-bank-theme="light"].tier-4 .roman-coffer-ribs { stroke: #986a40 !important; opacity: .9 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-oculus-outer { fill: #ae8147 !important; stroke: #f9e4aa !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-oculus { fill: #596a67 !important; stroke: #f4e0a3 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-side-arches,
+.bank-stage[data-bank-theme="light"].tier-4 .roman-hall-arch { fill: #8e7557 !important; stroke: #f4e8cf !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-column { stroke: #b9a57e !important; stroke-width: 20 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-column-flute { stroke: #efe1c6 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .roman-capital,
+.bank-stage[data-bank-theme="light"].tier-4 .roman-column-base { fill: #dfcca8 !important; stroke: #987448 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .mosaic-floor { fill: #b49c72 !important; stroke: #f2e5c9 !important; }
+.bank-stage[data-bank-theme="light"].tier-4 .mosaic-tessera { fill: #97713d !important; stroke: #f2e5c9 !important; }
+/* Light mode: one modern graphite-and-brass finish across all five banks.
+   Palette-only overrides; bank SVG shapes, spacing, and sizing stay unchanged. */
+.bank-stage[data-bank-theme="light"]{background-color:#e4e2de!important;background-image:radial-gradient(ellipse at 50% 72%,#b9945540,transparent 69%)!important;border-color:#c7c4bd!important}
+.bank-stage[data-bank-theme="light"] .stage-rank{color:#34363a!important;text-shadow:none!important}
+.bank-stage[data-bank-theme="light"] .stage-message{color:#34363a!important;background:#f2f0eb!important;border-color:#cac5bb!important;box-shadow:0 2px 8px #2222!important;backdrop-filter:none!important}
+.bank-stage[data-bank-theme="light"] .bank-art{filter:drop-shadow(0 12px 13px #17191d55)!important}
+.bank-stage[data-bank-theme="light"] #modernGlass stop:nth-of-type(1){stop-color:#68777c!important}
+.bank-stage[data-bank-theme="light"] #modernGlass stop:nth-of-type(2){stop-color:#252d33!important}
+.bank-stage[data-bank-theme="light"] #modernGlass stop:nth-of-type(3){stop-color:#829093!important}
+.bank-stage[data-bank-theme="light"] #stoneSurface stop:nth-of-type(1),.bank-stage[data-bank-theme="light"] #marbleSurface stop:nth-of-type(1),.bank-stage[data-bank-theme="light"] #romanConcrete stop:nth-of-type(1){stop-color:#555c62!important}
+.bank-stage[data-bank-theme="light"] #stoneSurface stop:nth-of-type(2),.bank-stage[data-bank-theme="light"] #marbleSurface stop:nth-of-type(2),.bank-stage[data-bank-theme="light"] #romanConcrete stop:nth-of-type(2){stop-color:#30353b!important}
+.bank-stage[data-bank-theme="light"] #stoneSurface stop:nth-of-type(3),.bank-stage[data-bank-theme="light"] #marbleSurface stop:nth-of-type(3),.bank-stage[data-bank-theme="light"] #romanConcrete stop:nth-of-type(3){stop-color:#1b1f24!important}
+
+/* 1 · Modern branch */
+.bank-stage[data-bank-theme="light"].tier-0 .modern-shell{fill:#24282d!important;stroke:#a4aaab!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-roof,.bank-stage[data-bank-theme="light"].tier-0 .modern-foundation{fill:#14171b!important;stroke:#8d9699!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-glass{stroke:#aeb5b4!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-mullions,.bank-stage[data-bank-theme="light"].tier-0 .modern-door-detail{stroke:#aeb8b7!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-door{fill:#171a1e!important;stroke:#cfaa62!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-sign{fill:#111417!important;stroke:#c9a75f!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-sign-main{fill:#f1eee6!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-sign-sub{fill:#dbbd79!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-canopy{fill:#202429!important;stroke:#aab0ae!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-canopy-light,.bank-stage[data-bank-theme="light"].tier-0 .modern-sign-glow{stroke:#d8b96f!important;filter:none!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-paving{stroke:#72797c!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-planter{fill:#25282a!important;stroke:#a99a79!important}
+.bank-stage[data-bank-theme="light"].tier-0 .modern-bike-rack{stroke:#444c51!important}
+
+/* 2 · Art Deco */
+.bank-stage[data-bank-theme="light"].tier-1 .deco-wall{fill:#24272c!important;stroke:#9ea3a2!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-steps{fill:#171a1e!important;stroke:#858d8e!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-cornice,.bank-stage[data-bank-theme="light"].tier-1 .deco-relief-panel{fill:#25292e!important;stroke:#c4a25d!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-pier{stroke:#a5aaab!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-relief,.bank-stage[data-bank-theme="light"].tier-1 .deco-inlay,.bank-stage[data-bank-theme="light"].tier-1 .deco-step-inlay,.bank-stage[data-bank-theme="light"].tier-1 .deco-relief-detail,.bank-stage[data-bank-theme="light"].tier-1 .deco-sunburst{stroke:#d3b46d!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-entry-frame{fill:#4a4031!important;stroke:#d4b46d!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-door{fill:#15191d!important;stroke:#bd9952!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-door-lines,.bank-stage[data-bank-theme="light"].tier-1 .deco-handrail{stroke:#c6a861!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-handle{fill:#e0c47c!important;stroke:#443a2b!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-uplight{stroke:#d7b462!important;filter:none!important}
+.bank-stage[data-bank-theme="light"].tier-1 .deco-planter{fill:#26292c!important;stroke:#a48a56!important}
+
+/* 3 · Beaux-Arts */
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-wall{fill:#25282d!important;stroke:#92999b!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-cornice{fill:#373c42!important;stroke:#b2a071!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-podium,.bank-stage[data-bank-theme="light"].tier-2 .beaux-stairs{fill:#1a1d21!important;stroke:#858c8f!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-hall-opening,.bank-stage[data-bank-theme="light"].tier-2 .beaux-window-frame{fill:#171a1e!important;stroke:#c4a35e!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-hall-glass,.bank-stage[data-bank-theme="light"].tier-2 .beaux-window-glass{fill:url(#modernGlass)!important;stroke:#a6adad!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-hall-lines,.bank-stage[data-bank-theme="light"].tier-2 .beaux-pilaster{stroke:#aab1b1!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-keystone{fill:#ae8950!important;stroke:#e0c477!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-base-line,.bank-stage[data-bank-theme="light"].tier-2 .beaux-entry-threshold,.bank-stage[data-bank-theme="light"].tier-2 .beaux-balustrade{stroke:#b7a36e!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-urn-base,.bank-stage[data-bank-theme="light"].tier-2 .beaux-fountain-plinth{fill:#272a2e!important;stroke:#a49261!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-urn{fill:#3a3d3e!important;stroke:#aaa080!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-lamp-post{stroke:#4a4e51!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-fountain-basin{fill:#33494e!important;stroke:#b8aa82!important}
+.bank-stage[data-bank-theme="light"].tier-2 .beaux-fountain-jet{stroke:#c1d6d2!important}
+
+/* 4 · Greek Revival */
+.bank-stage[data-bank-theme="light"].tier-3 .greek-pediment{fill:#292d32!important;stroke:#a7abad!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-entablature{fill:#181b1f!important;stroke:#a7abad!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-podium,.bank-stage[data-bank-theme="light"].tier-3 .greek-stairs-front{fill:#202328!important;stroke:#969c9e!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-marble-vein{stroke:#8d9698!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-keyline,.bank-stage[data-bank-theme="light"].tier-3 .greek-relief,.bank-stage[data-bank-theme="light"].tier-3 .greek-frieze-line,.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-ridge,.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-inset,.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-cornice,.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-volutes{stroke:#d1b36b!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-column{stroke:#24282d!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-column-flute{stroke:#737b7f!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-capital,.bank-stage[data-bank-theme="light"].tier-3 .greek-base{fill:#363b40!important;stroke:#9da3a3!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-door-frame{fill:#715b34!important;stroke:#e0c479!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-door{fill:#161a1e!important;stroke:#c3a15b!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-door-lines,.bank-stage[data-bank-theme="light"].tier-3 .greek-threshold{stroke:#d6b76b!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-inscription{fill:#e1c67f!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-medallion{fill:#303439!important;stroke:#d1b36b!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-medallion-ring{fill:none!important;stroke:#d1b36b!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-restoration-rosette{fill:#c6a35d!important;stroke:#28251f!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-lion-statue{fill:#373b3e!important;stroke:#c1a35f!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-lion-mane{fill:#55595a!important;stroke:#c1a35f!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-lion-face{fill:#26292c!important;stroke:#a98b51!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-lion-plinth,.bank-stage[data-bank-theme="light"].tier-3 .greek-flagpole{stroke:#82714b!important}
+.bank-stage[data-bank-theme="light"].tier-3 .greek-flag{fill:#9a3f39!important;stroke:#cfb46f!important}
+
+/* 5 · Roman */
+.bank-stage[data-bank-theme="light"].tier-4 .roman-podium,.bank-stage[data-bank-theme="light"].tier-4 .roman-dome{fill:url(#romanConcrete)!important;stroke:#a7a99f!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-coffer-rings,.bank-stage[data-bank-theme="light"].tier-4 .roman-coffer-ribs{stroke:#bca364!important;opacity:.92!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-oculus-outer{fill:#9c7942!important;stroke:#e8cf8e!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-oculus{fill:#1d2428!important;stroke:#d5ba75!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-side-arches,.bank-stage[data-bank-theme="light"].tier-4 .roman-hall-arch{fill:#292d32!important;stroke:#a5aaa9!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-arch-glass,.bank-stage[data-bank-theme="light"].tier-4 .treasury-interior{fill:url(#modernGlass)!important;stroke:#a8a99d!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-hall-lines{stroke:#c7aa63!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-column{stroke:#24282d!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-column-flute{stroke:#777d80!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-capital,.bank-stage[data-bank-theme="light"].tier-4 .roman-column-base{fill:#393c40!important;stroke:#9da1a0!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-acanthus{stroke:#c6a760!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-vault-door-leaf path{fill:#303237!important;stroke:#d0ae61!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-vault-ring{fill:#22262a!important;stroke:#e0c47a!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-vault-plate{fill:#111417!important;stroke:#c9a55c!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-vault-hub{fill:#d8bb73!important;stroke:#f0d994!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-vault-spokes{stroke:#d8bb73!important}
+.bank-stage[data-bank-theme="light"].tier-4 .mosaic-floor,.bank-stage[data-bank-theme="light"].tier-4 .roman-piazza{fill:#24282d!important;stroke:#b29a61!important}
+.bank-stage[data-bank-theme="light"].tier-4 .mosaic-grout,.bank-stage[data-bank-theme="light"].tier-4 .mosaic-grid,.bank-stage[data-bank-theme="light"].tier-4 .roman-paving-grid,.bank-stage[data-bank-theme="light"].tier-4 .roman-piazza-border{stroke:#82734d!important}
+.bank-stage[data-bank-theme="light"].tier-4 .mosaic-tessera,.bank-stage[data-bank-theme="light"].tier-4 .obelisk-inlay{fill:#d2b269!important;stroke:#292721!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-grand-stairs{fill:#35393d!important;stroke:#b19a61!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-fountain-basin{fill:#34393d!important;stroke:#c2a865!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-fountain-water{fill:#465e63!important;stroke:#bdc8c4!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-obelisk{fill:#8f713e!important;stroke:#d6b96d!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-statue-pedestal{fill:#292d31!important;stroke:#b49a60!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-statue,.bank-stage[data-bank-theme="light"].tier-4 .roman-statue-head{fill:#55504a!important;stroke:#c0a162!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-torch-post{stroke:#8d7040!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-torch-flame{fill:#d79542!important;stroke:#f1ce7b!important}
+.bank-stage[data-bank-theme="light"].tier-4 .roman-cypress{fill:#30443a!important;stroke:#1f302a!important}
+
+/* Neoclassical museum-bank: a grounded stone envelope, glazed galleries, and an integrated entrance. */
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-facade { fill: #435346; stroke: #d1c58f; stroke-width: 2; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-gallery-frame { fill: #776d4d; stroke: #dfc77f; stroke-width: 2; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-gallery-glass { fill: #273b3b; stroke: #c9b777; stroke-width: 1.4; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-gallery-mullions { fill: none; stroke: #b5c0b3; stroke-width: 1.2; opacity: .82; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-portal { fill: #35463e; stroke: #d8bd73; stroke-width: 2.4; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-transom-frame { fill: #8c7548; stroke: #e7cb7b; stroke-width: 1.4; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-transom-glass { fill: #25383a; stroke: #d4b76b; stroke-width: 1; }
+html[data-theme="dark"] .bank-stage.tier-3 .greek-museum-transom-mullion { fill: none; stroke: #dec47a; stroke-width: 1; }
+
+/* The light-mode bank deliberately retains its requested charcoal-and-brass finish. */
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-facade { fill: #202328 !important; stroke: #969c9e !important; stroke-width: 2 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-gallery-frame { fill: #34383d !important; stroke: #c9a55c !important; stroke-width: 2 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-gallery-glass { fill: #14191d !important; stroke: #b89553 !important; stroke-width: 1.4 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-gallery-mullions { fill: none !important; stroke: #788286 !important; stroke-width: 1.2 !important; opacity: .9 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-portal { fill: #24282d !important; stroke: #d1b36b !important; stroke-width: 2.4 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-transom-frame { fill: #34383d !important; stroke: #c9a55c !important; stroke-width: 1.4 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-transom-glass { fill: #12171b !important; stroke: #bd9953 !important; stroke-width: 1 !important; }
+.bank-stage[data-bank-theme="light"].tier-3 .greek-museum-transom-mullion { fill: none !important; stroke: #d1b36b !important; stroke-width: 1 !important; }

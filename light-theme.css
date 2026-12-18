@@ -1,0 +1,335 @@
+/* Warm, low-glare light theme shared by every MoneyWise view. */
+html[data-theme="dark"] select,
+html[data-theme="dark"] option,
+html[data-theme="dark"] optgroup {
+  color-scheme: dark;
+  background-color: #201e23;
+  color: #f1edf1;
+}
+html[data-theme="dark"] option:checked { background-color: #3a3031; color: #fff4df; }
+html[data-theme="dark"] option:hover { background-color: #332b2e; }
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f1ede7;
+  --panel: #fbf8f3;
+  --panel2: #f4eee7;
+  --line: #ddd3c9;
+  --text: #302b2c;
+  --muted: #71696b;
+  --red: #c64f46;
+  --green: #4c754c;
+  --gold: #98702e;
+  background: var(--bg);
+  color: var(--text);
+}
+html[data-theme="light"] body { background: var(--bg); color: var(--text); }
+html[data-theme="light"] .app-shell { background: transparent; }
+html[data-theme="light"] main { color: var(--text); }
+html[data-theme="light"] .site-header { background: #f4f0eaf2; border-color: #ded5cc; }
+html[data-theme="light"] .brand { color: #302b2c; }
+html[data-theme="light"] .brand-mark { border-color: #453435; box-shadow: 0 3px 12px #5540351a; }
+html[data-theme="light"] .tab-button { color: #665e61; }
+html[data-theme="light"] .tab-button:hover { background: #e9e1d9; color: #302b2c; }
+html[data-theme="light"] .tab-button.active { background: #e9e0d8; border-color: #d7c9be; color: #302b2c; }
+html[data-theme="light"] .header-date,
+html[data-theme="light"] .theme-toggle,
+html[data-theme="light"] .welcome-sub,
+html[data-theme="light"] .target-label,
+html[data-theme="light"] .stat-note,
+html[data-theme="light"] footer { color: #71696b; }
+html[data-theme="light"] h1 em { color: #b7443d; }
+
+/* Cards, controls and actions use the same warm neutral surfaces. */
+html[data-theme="light"] .pig-card,
+html[data-theme="light"] .goal-edit-card,
+html[data-theme="light"] .safe-card,
+html[data-theme="light"] .panel,
+html[data-theme="light"] .stat-card,
+html[data-theme="light"] .goal-manager-card,
+html[data-theme="light"] .goal-settings-card,
+html[data-theme="light"] .goal-edit-card,
+html[data-theme="light"] .current-balance-chip,
+html[data-theme="light"] .account-card,
+html[data-theme="light"] .history-panel,
+html[data-theme="light"] .budget-planner,
+html[data-theme="light"] .amount-entry-card,
+html[data-theme="light"] .transfer-card,
+html[data-theme="light"] .quick-recent,
+html[data-theme="light"] .insight-card {
+  background: #faf7f2;
+  border-color: #ddd3ca;
+  color: #302b2c;
+  box-shadow: 0 5px 18px #5645360c;
+}
+html[data-theme="light"] .pig-card { background: #f4eee8; }
+html[data-theme="light"] .safe-card { background: #f5efe8; }
+html[data-theme="light"] .current-balance-chip small,
+html[data-theme="light"] .goal-manager-copy small,
+html[data-theme="light"] .dialog-note,
+html[data-theme="light"] .month-compare,
+html[data-theme="light"] .week-total,
+html[data-theme="light"] .budget-plan-note,
+html[data-theme="light"] .transfer-intro,
+html[data-theme="light"] .quick-recent-empty { color: #71696b; }
+html[data-theme="light"] .button.outline,
+html[data-theme="light"] .button.secondary,
+html[data-theme="light"] .small-button,
+html[data-theme="light"] .icon-button,
+html[data-theme="light"] .month-nav button,
+html[data-theme="light"] .row-actions button,
+html[data-theme="light"] .transfer-close {
+  background: #f5f0ea;
+  border-color: #d8cec5;
+  color: #40383a;
+}
+html[data-theme="light"] .button.primary { background: #c64f46; border-color: #b3463f; color: #fffaf7; }
+html[data-theme="light"] .button.primary:hover { background: #b94740; }
+html[data-theme="light"] .button:focus-visible,
+html[data-theme="light"] button:focus-visible,
+html[data-theme="light"] select:focus-visible,
+html[data-theme="light"] input:focus-visible { outline-color: #a77839; }
+
+html[data-theme="light"] input,
+html[data-theme="light"] select,
+html[data-theme="light"] textarea,
+html[data-theme="light"] .date-filter,
+html[data-theme="light"] .search-wrap,
+html[data-theme="light"] .transfer-account select,
+html[data-theme="light"] .account-picker-trigger {
+  color-scheme: light;
+  background-color: #fffaf5;
+  border-color: #d6cbc1;
+  color: #302b2c;
+}
+html[data-theme="light"] input::placeholder,
+html[data-theme="light"] textarea::placeholder,
+html[data-theme="light"] .search-wrap input::placeholder { color: #898183; opacity: 1; }
+html[data-theme="light"] select option,
+html[data-theme="light"] select optgroup {
+  color-scheme: light;
+  background: #fffaf5;
+  color: #302b2c;
+}
+html[data-theme="light"] select option:checked { background: #eadfd4; color: #302b2c; }
+html[data-theme="light"] select option:hover { background: #f0e5d9; color: #302b2c; }
+html[data-theme="light"] .field { color: #51484a; }
+html[data-theme="light"] .field small,
+html[data-theme="light"] .budget-account-field small,
+html[data-theme="light"] .entry-time-help { color: #766d6e; }
+html[data-theme="light"] .search-wrap input { color: #302b2c; }
+html[data-theme="light"] .dialog { background: #faf7f2; color: #302b2c; border-color: #d8cec5; box-shadow: 0 18px 55px #3c302733; }
+html[data-theme="light"] .dialog::backdrop { background: #30272880; }
+html[data-theme="light"] .toast { background: #fbf7f1; color: #302b2c; border-color: #d8cec5; box-shadow: 0 9px 25px #49382a24; }
+html[data-theme="light"] .form-error { color: #a53932; }
+html[data-theme="light"] .entry-type-help { background: #c64f4610; color: #5c5051; }
+html[data-theme="light"] .entry-amount-wrap { background: #fffaf5; border-color: #d6cbc1; }
+html[data-theme="light"] .entry-amount-wrap input#entry-amount { background: transparent; color: #302b2c; }
+html[data-theme="light"] .entry-amount-wrap:focus-within { border-color: #b57f44; }
+html[data-theme="light"] .account-picker-menu { background: #fbf7f1; border-color: #d6cbc1; }
+html[data-theme="light"] .account-picker-option { color: #302b2c; }
+html[data-theme="light"] .account-picker-option:hover,
+html[data-theme="light"] .account-picker-option:focus-visible { background: #eee6de; border-color: #d8cec5; }
+html[data-theme="light"] .picker-account-copy strong { color: #302b2c; }
+html[data-theme="light"] .picker-account-copy small { color: #71696b; }
+
+/* Activity is readable at rest, while filtering, and in native option menus. */
+html[data-theme="light"] .filters select,
+html[data-theme="light"] .date-filter,
+html[data-theme="light"] .search-wrap,
+html[data-theme="light"] .search-wrap input,
+html[data-theme="light"] .date-filter input { background: #fffaf5; color: #302b2c; border-color: #d6cbc1; }
+html[data-theme="light"] .transaction-row { background: #faf7f2; border-color: #e5ddd5; }
+html[data-theme="light"] .transaction-row:hover { background: #f4eee7; border-color: #d9cec5; }
+html[data-theme="light"] .tx-title,
+html[data-theme="light"] .transaction-row .tx-title { color: #302b2c; }
+html[data-theme="light"] .tx-note,
+html[data-theme="light"] .tx-category,
+html[data-theme="light"] .tx-date { color: #71696b; }
+html[data-theme="light"] .tx-date small { display: block; margin-top: 3px; color: #817779; font: 8px var(--mono); }
+.tx-date small { display: block; margin-top: 3px; font: 8px var(--mono); }
+html[data-theme="light"] .tx-glyph { background: #eee6de; color: #51484a; }
+html[data-theme="light"] .filtered-total { color: #71696b; }
+html[data-theme="light"] .filtered-total b { color: #302b2c; }
+
+/* Budgets, Insights, alerts, charts and account-management panels. */
+html[data-theme="light"] .budget-planner-head p,
+html[data-theme="light"] .budget-live-balance,
+html[data-theme="light"] .budget-result-grid article span,
+html[data-theme="light"] .legend-item,
+html[data-theme="light"] .day-label,
+html[data-theme="light"] .stat-label { color: #71696b; }
+html[data-theme="light"] .budget-account-option,
+html[data-theme="light"] .budget-result-grid article,
+html[data-theme="light"] .money-action-tabs,
+html[data-theme="light"] .spend-details,
+html[data-theme="light"] .category-manager-row,
+html[data-theme="light"] .category-editor,
+html[data-theme="light"] .managed-account,
+html[data-theme="light"] .account-editor,
+html[data-theme="light"] .quick-keypad button,
+html[data-theme="light"] .quick-presets button {
+  background: #f5f0ea;
+  border-color: #ddd3ca;
+  color: #302b2c;
+}
+html[data-theme="light"] .budget-account-option b,
+html[data-theme="light"] .budget-result-grid article strong,
+html[data-theme="light"] .managed-account b,
+html[data-theme="light"] .category-manager-row b { color: #302b2c; }
+html[data-theme="light"] .budget-account-option small,
+html[data-theme="light"] .managed-account small,
+html[data-theme="light"] .category-editor small { color: #71696b; }
+html[data-theme="light"] .budget-outlook-result { background: #f7f2ec; border-color: #ded4ca; color: #51484a; }
+html[data-theme="light"] .budget-outlook-result strong,
+html[data-theme="light"] .budget-live-balance b { color: #74521e; }
+html[data-theme="light"] .budget-advice { background: #edf3e9; border-color: #cbd9c4; color: #405d3d; }
+html[data-theme="light"] .budget-advice.needs-adjustment { background: #f7ece8; border-color: #e3c7bf; color: #82433d; }
+html[data-theme="light"] .budget-chip { background: #f3ede7; border-color: #d8cec5; color: #51484a; }
+html[data-theme="light"] .alert-card { background: #f8f3ed; border-color: #ddd3ca; }
+html[data-theme="light"] .alert-card p { color: #51484a; }
+html[data-theme="light"] .alert-card strong { color: #302b2c; }
+html[data-theme="light"] .count-badge { background: #eee7e0; color: #665e61; }
+html[data-theme="light"] .week-chart { border-color: #d8cec5; background: repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#e8e1da 32px,#e8e1da 33px); }
+html[data-theme="light"] .week-total { color: #51484a; }
+html[data-theme="light"] .month-nav b { color: #51484a; }
+html[data-theme="light"] .safe-divider { background: #ded5cc; }
+html[data-theme="light"] .safe-foot { color: #71696b; }
+html[data-theme="light"] .safe-foot b { color: #51484a; }
+html[data-theme="light"] .current-balance-chip .eyebrow { color: #805d27; }
+html[data-theme="light"] .goal-manager-copy .eyebrow { color: #805d27; }
+html[data-theme="light"] .goal-manager-cta { background: #f0e8df; border-color: #d8cabe; color: #6b4c21; }
+html[data-theme="light"] .goal-manager-arrow { background: #382b29; border-color: #382b29; color: #f4d492; }
+html[data-theme="light"] .goal-manager-card:before { border-color: #a7783919; background: repeating-radial-gradient(circle,transparent 0 24px,#a7783910 25px 26px,transparent 27px 43px); box-shadow:none; }
+
+/* Each savings milestone keeps its architecture, with a coordinated stone finish. */
+html[data-theme="light"] .bank-home-card { background: #f8f4ee; border-color: #ddd3ca; box-shadow: 0 6px 22px #493a2b0d; }
+html[data-theme="light"] .bank-stage { border-color: transparent; background-color: #f1ebe4; }
+html[data-theme="light"] .bank-stage:after { background-image: linear-gradient(#69574708 1px,transparent 1px),linear-gradient(90deg,#69574708 1px,transparent 1px); }
+html[data-theme="light"] .bank-stage-copy .stage-rank { color: #51433b; text-shadow: none; }
+html[data-theme="light"] .bank-stage-copy .stage-message { color: #51484a; background: #fbf7f1; border-color: #d9cec5; box-shadow: 0 2px 8px #493a2b10; backdrop-filter: none; }
+html[data-theme="light"] .bank-stage.tier-0 { background-image: radial-gradient(ellipse at 50% 68%,#93aaa32e,transparent 69%); background-color: #e8eeea; }
+html[data-theme="light"] .bank-stage.tier-1 { background-image: radial-gradient(ellipse at 50% 68%,#bd9c6b25,transparent 69%); background-color: #f1e9de; }
+html[data-theme="light"] .bank-stage.tier-2 { background-image: radial-gradient(ellipse at 50% 68%,#b9826523,transparent 69%); background-color: #f0e7e0; }
+html[data-theme="light"] .bank-stage.tier-3 { background-image: radial-gradient(ellipse at 50% 68%,#7d927a24,transparent 69%); background-color: #e9ece5; }
+html[data-theme="light"] .bank-stage.tier-4 { background-image: radial-gradient(ellipse at 50% 68%,#c5a45b2b,transparent 70%); background-color: #f1ead9; }
+html[data-theme="light"] .bank-home-card,
+html[data-theme="light"] .bank-stage #bank-scene .bank-art,
+html[data-theme="light"] .bank-home-card .current-balance-chip,
+html[data-theme="light"] .bank-home-card .account-card { box-shadow: none; }
+html[data-theme="light"] .bank-art .architecture-shadow { opacity: 0; }
+
+html[data-theme="light"] #modernGlass stop:nth-of-type(1) { stop-color: #dce8e4; }
+html[data-theme="light"] #modernGlass stop:nth-of-type(2) { stop-color: #81999a; }
+html[data-theme="light"] #modernGlass stop:nth-of-type(3) { stop-color: #e3e9e2; }
+html[data-theme="light"] #stoneSurface stop:nth-of-type(1) { stop-color: #eee5d6; }
+html[data-theme="light"] #stoneSurface stop:nth-of-type(2) { stop-color: #c8bba5; }
+html[data-theme="light"] #stoneSurface stop:nth-of-type(3) { stop-color: #a59783; }
+html[data-theme="light"] #brassSurface stop:nth-of-type(1) { stop-color: #efd597; }
+html[data-theme="light"] #brassSurface stop:nth-of-type(2) { stop-color: #bd9455; }
+html[data-theme="light"] #brassSurface stop:nth-of-type(3) { stop-color: #846640; }
+html[data-theme="light"] #marbleSurface stop:nth-of-type(1) { stop-color: #f5eddb; }
+html[data-theme="light"] #marbleSurface stop:nth-of-type(2) { stop-color: #d5c8ac; }
+html[data-theme="light"] #marbleSurface stop:nth-of-type(3) { stop-color: #ad9d7e; }
+html[data-theme="light"] #romanConcrete stop:nth-of-type(1) { stop-color: #e5d8bb; }
+html[data-theme="light"] #romanConcrete stop:nth-of-type(2) { stop-color: #c4b493; }
+html[data-theme="light"] #romanConcrete stop:nth-of-type(3) { stop-color: #9b8b6e; }
+html[data-theme="light"] .bank-art .modern-shell { fill: #dbe3e0; stroke: #7e918f; }
+html[data-theme="light"] .bank-art .modern-roof,
+html[data-theme="light"] .bank-art .modern-foundation { fill: #637879; stroke: #d5dfd9; }
+html[data-theme="light"] .bank-art .modern-glass { stroke: #eef0e9; }
+html[data-theme="light"] .bank-art .modern-door { fill: #45585b; stroke: #e6e8df; }
+html[data-theme="light"] .bank-art .modern-sign { fill: #38494b; stroke: #d4c39a; }
+html[data-theme="light"] .bank-art .modern-sign-main,
+html[data-theme="light"] .bank-art .modern-sign-sub { fill: #fff8e9; }
+html[data-theme="light"] .bank-art .deco-wall { fill: #e8dfd1; stroke: #a78c60; }
+html[data-theme="light"] .bank-art .deco-steps { fill: #c9bba5; stroke: #96794c; }
+html[data-theme="light"] .bank-art .deco-door { fill: #59696a; stroke: #b38a4d; }
+html[data-theme="light"] .bank-art .deco-relief,
+html[data-theme="light"] .bank-art .deco-inlay,
+html[data-theme="light"] .bank-art .deco-step-inlay { stroke: #9b7841; }
+html[data-theme="light"] .bank-art .beaux-wall { fill: #e8e0d3; stroke: #9e917c; }
+html[data-theme="light"] .bank-art .beaux-cornice { fill: #f1e9dc; stroke: #a69880; }
+html[data-theme="light"] .bank-art .beaux-hall-opening,
+html[data-theme="light"] .bank-art .beaux-window-frame { fill: #8c806b; stroke: #f4ebd9; }
+html[data-theme="light"] .bank-art .greek-pediment { fill: #eee8d9; stroke: #9b8b6f; }
+html[data-theme="light"] .bank-art .greek-entablature { fill: #d5c8ad; stroke: #97866a; }
+html[data-theme="light"] .bank-art .greek-door-frame { fill: #ac9162; stroke: #ebd39b; }
+html[data-theme="light"] .bank-art .greek-door { fill: #5c6966; stroke: #c7a967; }
+html[data-theme="light"] .bank-art .greek-door-lines,
+html[data-theme="light"] .bank-art .greek-frieze-line { stroke: #806a45; }
+html[data-theme="light"] .bank-art .greek-inscription { fill: #5e4b34; }
+html[data-theme="light"] .bank-art .roman-side-arches,
+html[data-theme="light"] .bank-art .roman-hall-arch { fill: #796d5a; stroke: #eee1c2; }
+html[data-theme="light"] .bank-art .roman-oculus-outer { fill: #a8894f; stroke: #f5e3b4; }
+html[data-theme="light"] .bank-art .roman-oculus { fill: #5b6260; stroke: #f0e2c1; }
+html[data-theme="light"] .bank-art .mosaic-floor { fill: #c7b78e; stroke: #eee0b9; }
+html[data-theme="light"] .bank-art .mosaic-grout,
+html[data-theme="light"] .bank-art .mosaic-grid { stroke: #8f805f; }
+html[data-theme="light"] .bank-art .mosaic-tessera { fill: #a98442; stroke: #efe0b7; }
+html[data-theme="light"] .bank-art .treasury-interior { fill: #493a2a; stroke: #e8c96f; }
+html[data-theme="light"] .bank-art .roman-vault-door-leaf { stroke: #f0d18a; }
+
+html[data-theme="light"] .goal-progress-block,
+html[data-theme="light"] .bank-progress-block { border-color: #d9cfc5; }
+html[data-theme="light"] .bank-progress-block .progress-track { background: #ddd4cd; }
+html[data-theme="light"] .saved-amount,
+html[data-theme="light"] .goal-of b,
+html[data-theme="light"] .goal-percent-pill { color: #302b2c; }
+html[data-theme="light"] .goal-percent-pill { background: #f1e6d7; border-color: #ddc9a8; }
+html[data-theme="light"] .goal-reward-button { background: #725528; border-color: #97743c; color: #fff3d6; box-shadow: none; }
+html[data-theme="light"] .goal-dark-overlay { background: #292222cc; }
+html[data-theme="light"] .goal-celebration { color: #fff2d5; }
+html[data-theme="light"] .milestone-card {
+  background: radial-gradient(ellipse at 50% 40%,#efe0c9,#f8f2e8 68%);
+  border-color: #d6c29b;
+  color: #302b2c;
+  box-shadow: 0 24px 70px #30251f44;
+}
+html[data-theme="light"] .milestone-kicker,
+html[data-theme="light"] .milestone-rank { color: #805d27; }
+html[data-theme="light"] .milestone-card p { color: #665c59; }
+html[data-theme="light"] .milestone-close { background: #c64f46; border-color: #b3463f; color: #fffaf7; }
+html[data-theme="light"] .goal-celebration {
+  background: linear-gradient(145deg,#f7f0e4f5,#efe4d1f7);
+  border-color: #b79050;
+  color: #493b2b;
+  box-shadow: 0 16px 55px #1e171266,0 0 24px #d3a64d35;
+}
+html[data-theme="light"] .goal-celebration h2 { color: #493b2b; }
+html[data-theme="light"] .goal-celebration p { color: #675b4f; }
+html[data-theme="light"] .goal-celebration .milestone-kicker { color: #805d27; }
+html[data-theme="light"] .transfer-animation-card {
+  background: radial-gradient(ellipse at 50% 38%,#efe2d3,#f8f3ed 70%);
+  border-color: #d5c4b5;
+  color: #302b2c;
+  box-shadow: 0 24px 70px #30251f44;
+}
+html[data-theme="light"] .transfer-animation h2,
+html[data-theme="light"] .flight-account strong { color: #302b2c; }
+html[data-theme="light"] .flight-account { background: #f5eee7; border-color: #d7c9be; }
+html[data-theme="light"] .flight-account small,
+html[data-theme="light"] .transfer-success-details { color: #71696b; }
+html[data-theme="light"] .transfer-success-details b { color: #805d27; }
+html[data-theme="light"] .transfer-animation-close { background: #eee6de; border-color: #d5c9bf; color: #40383a; }
+html[data-theme="light"] .quick-confirm-icon { background: #f3e8d7; border-color: #d4bd91; color: #805d27; }
+html[data-theme="light"] .quick-confirm-summary { background: #f2ece5; border-color: #ddd3ca; }
+html[data-theme="light"] .quick-confirm-summary span { color: #71696b; }
+html[data-theme="light"] .quick-confirm-summary b { color: #302b2c; }
+
+html[data-theme="light"] .first-visit-screen { background: #f1ede7; }
+html[data-theme="light"] .first-visit-card { color: #302b2c; }
+html[data-theme="light"] .empty-state { color: #71696b; }
+html[data-theme="light"] .category-manager-row button,
+html[data-theme="light"] .managed-account button,
+html[data-theme="light"] .account-cancel-button { background: #f5f0ea; border-color: #d8cec5; color: #51484a; }
+html[data-theme="light"] .spending-category { background: #f7f2ec; border-color: #ddd3ca; }
+html[data-theme="light"] .spending-category b { color: #51484a; }
+html[data-theme="light"] .spending-category.selected { background: color-mix(in srgb,var(--category-accent),#fffaf5 88%); }
+
+.entry-date-time-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.entry-time-help { display: block; margin: -4px 0 12px; color: #8c8891; font-size: 8px; }
+html[data-theme="light"] .entry-date-time-fields .field { min-width: 0; }
+html[data-theme="light"] .entry-time-help { color: #766d6e; }
+@media (max-width: 480px) { .entry-date-time-fields { grid-template-columns: 1fr 1fr; gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { html[data-theme="light"] *, html[data-theme="light"] *::before, html[data-theme="light"] *::after { scroll-behavior: auto !important; } }
