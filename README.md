@@ -20,30 +20,30 @@ MoneyWise helps students track pocket money and expenses, see where their money 
 - Dark and light themes, responsive layouts, keyboard support, and reduced-motion preferences.
 
 ## Screenshots
-   ## My Bank Page(1st stage):
-      <img width="502" height="501" alt="image" src="https://github.com/user-attachments/assets/6c47c7d0-e3ca-48dc-9459-c5a025c12bef" />
-   ## My Bank Page(2nd stage):
-      <img width="485" height="494" alt="image" src="https://github.com/user-attachments/assets/5aee2a27-4d75-4297-8229-28597461d968" />
-   ## My Bank Page(3rd Stage):
-      <img width="479" height="494" alt="image" src="https://github.com/user-attachments/assets/f3f999ce-0817-4bc7-bb3f-5d7bd29f166b" />
-   ## My Bank Page (4th Stage):
-      <img width="488" height="490" alt="image" src="https://github.com/user-attachments/assets/55cff3f3-da23-4b7c-9514-a4dc22acfbd5" />
-   ## My Bank Page (5th Stage):
-      <img width="488" height="493" alt="image" src="https://github.com/user-attachments/assets/3ad794f5-c3ff-45b9-860a-a82fc0145cd6" />
-   ## My Bank Page (Completion Button):
-      <img width="478" height="492" alt="image" src="https://github.com/user-attachments/assets/03b0055f-1040-40f5-8616-341b5600d6aa" />
-   ## Manage Money (Adding Money) Page:
-      <img width="470" height="480" alt="image" src="https://github.com/user-attachments/assets/c17a5f61-2f01-4988-a2be-8050ce12d50c" />
-   ## Manage Money (Spending Money Page):
-      <img width="485" height="492" alt="image" src="https://github.com/user-attachments/assets/a23de576-45f4-4030-a6c3-e8cf195f53b0" />
-   ## Manage Money (Managing Accounts):
-      <img width="487" height="482" alt="image" src="https://github.com/user-attachments/assets/6f57a680-786b-4eab-93a0-401765dc53c0" />
-   ## Activity Page:
-      <img width="499" height="486" alt="image" src="https://github.com/user-attachments/assets/c6f1e8ae-ea27-41aa-a916-7cd0990b4168" />
-   ## Budget Page:
-      <img width="486" height="498" alt="image" src="https://github.com/user-attachments/assets/65a89e50-0eb2-4694-9b97-e6e66ec23acb" />
-   ## Insights Page:
-      <img width="492" height="388" alt="image" src="https://github.com/user-attachments/assets/1069cc32-340e-4309-a79a-985e141fdbaf" />
+### My Bank Page(1st stage)
+![My Bank Page(1st stage)](https://github.com/user-attachments/assets/6c47c7d0-e3ca-48dc-9459-c5a025c12bef)
+### My Bank Page(2nd stage)
+![My Bank Page(2nd stage)](https://github.com/user-attachments/assets/5aee2a27-4d75-4297-8229-28597461d968)
+### My Bank Page(3rd Stage)
+![My Bank Page(3rd Stage)](https://github.com/user-attachments/assets/f3f999ce-0817-4bc7-bb3f-5d7bd29f166b)
+### My Bank Page (4th Stage)
+![My Bank Page (4th Stage)](https://github.com/user-attachments/assets/55cff3f3-da23-4b7c-9514-a4dc22acfbd5)
+### My Bank Page (5th Stage)
+![My Bank Page (5th Stage)](https://github.com/user-attachments/assets/3ad794f5-c3ff-45b9-860a-a82fc0145cd6)
+### My Bank Page (Completion Button)
+![My Bank Page (Completion Button)](https://github.com/user-attachments/assets/03b0055f-1040-40f5-8616-341b5600d6aa)
+### Manage Money (Adding Money) Page
+![Manage Money (Adding Money) Page](https://github.com/user-attachments/assets/c17a5f61-2f01-4988-a2be-8050ce12d50c)
+### Manage Money (Spending Money Page)
+![Manage Money (Spending Money Page)](https://github.com/user-attachments/assets/a23de576-45f4-4030-a6c3-e8cf195f53b0)
+### Manage Money (Managing Accounts)
+![Manage Money (Managing Accounts)](https://github.com/user-attachments/assets/6f57a680-786b-4eab-93a0-401765dc53c0)
+### Activity Page
+![Activity Page](https://github.com/user-attachments/assets/c6f1e8ae-ea27-41aa-a916-7cd0990b4168)
+### Budget Page
+![Budget Page](https://github.com/user-attachments/assets/65a89e50-0eb2-4694-9b97-e6e66ec23acb)
+### Insights Page
+![Insights Page](https://github.com/user-attachments/assets/1069cc32-340e-4309-a79a-985e141fdbaf)
 ## Tools and libraries
 
 - **OpenAI Codex / ChatGPT** — AI-assisted coding and UI iteration.
